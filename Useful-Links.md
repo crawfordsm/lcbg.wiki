@@ -1,3 +1,13 @@
+### LCBGs
+
+* Papers
+    - [x] https://ui.adsabs.harvard.edu/abs/2017MNRAS.470.4382R/abstract
+    - [x] https://ui.adsabs.harvard.edu/abs/2006ApJ...636L..13C/abstract
+    - [x] https://ui.adsabs.harvard.edu/abs/2011ApJ...741...98C/abstract
+    - [x] https://ui.adsabs.harvard.edu/abs/2014ApJ...786...30C/abstract
+    - [x] https://ui.adsabs.harvard.edu/abs/2016ApJ...817...87C/abstract
+ 
+
 ### AstroDeep
 * Main data page
     * http://www.astrodeep.eu/frontier-fields/
