@@ -18,10 +18,14 @@
     * http://www.astrodeep.eu/frontier-fields-download/
 
 ### Kcorrection
+
+- Original link:
+    * https://drive.google.com/drive/folders/1k8XDMDo_QSSgXDmwhxdZEEg2ifT2sfva
+
 - [x] The Kcorrection [David W. Hogg et al]:
     * https://arxiv.org/pdf/astro-ph/0210394.pdf
 
-- [x] Lucas example repo
+- Lucas example repo
     * https://github.com/lrhunt/LCBG_SELECTION
 
 ### Other
