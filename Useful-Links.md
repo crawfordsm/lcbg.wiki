@@ -38,3 +38,5 @@
     * Fig 5. shows a plot of F814W Vs.F814W-F105W
 
 - Filter AB to Vega: http://www.baryons.org/ezgal/filters.php
+
+- Cool video of Abell 2744: https://www.youtube.com/watch?v=FOhT_kps2GM&feature=emb_title
