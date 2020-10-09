@@ -20,6 +20,12 @@
     * https://www.aanda.org/articles/aa/pdf/2016/06/aa27514-15.pdf
 * Data Download Page:
     * http://www.astrodeep.eu/frontier-fields-download/
+* Interactive Page:
+    * http://astrodeep.u-strasbg.fr/ff/
+
+### Muse Science
+* Abell 2744 Spectral Catalog and Paper:
+    * http://muse-vlt.eu/science/a2744/
 
 ### Kcorrection
 
