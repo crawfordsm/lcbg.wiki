@@ -24,6 +24,9 @@
     * http://astrodeep.u-strasbg.fr/ff/
 
 ### Muse Science
+* All data;
+    * https://cral-perso.univ-lyon1.fr/labo/perso/johan.richard/MUSE_data_release/
+
 * Abell 2744 Spectral Catalog and Paper:
     * http://muse-vlt.eu/science/a2744/
 
