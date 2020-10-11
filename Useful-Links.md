@@ -32,8 +32,9 @@
     * http://muse-vlt.eu/science/a2744/
 
 ### Grism Lens-Amplified Survey from Space ("GLASS")
-* Data Page:
-    * https://archive.stsci.edu/prepds/glass/
+
+* Public page: http://glass.astro.ucla.edu
+* Data Page: https://archive.stsci.edu/prepds/glass/
 
 ### Kcorrection
 
