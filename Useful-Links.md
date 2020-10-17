@@ -59,4 +59,6 @@
 
 - Filter AB to Vega: http://www.baryons.org/ezgal/filters.php
 
+- HST zero points: https://www.researchgate.net/profile/Nimish_Hathi/publication/230951842/figure/tbl1/AS:669052099915785@1536525859269/CANDELS-ACS-and-WFC3-Filter-Zero-Points-a.png
+
 - Cool video of Abell 2744: https://www.youtube.com/watch?v=FOhT_kps2GM&feature=emb_title
