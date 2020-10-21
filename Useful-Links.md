@@ -22,6 +22,8 @@
     * http://www.astrodeep.eu/frontier-fields-download/
 * Interactive Page:
     * http://astrodeep.u-strasbg.fr/ff/
+* Image of galaxy fit:
+    * http://ia2-guest.oats.inaf.it/wp-content/uploads/2016/02/Screen-Shot-2016-02-17-at-17.51.45.png
 
 ### Muse Science
 * All data:
